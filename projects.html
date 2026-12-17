@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sergiy Turenko — Python Developer</title>
+<meta name="description" content="Sergiy Turenko — Python developer. Backend development, Odoo, Django, FastAPI, API integrations and business automation.">
+<meta name="theme-color" content="#0b1220">
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#121d2e;--line:#26354a;--text:#f1f5fc;--muted:#aab8cc;--accent:#64e5bc;--blue:#83b7ff}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 87% 2%,#153345 0,transparent 35%),var(--bg);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text)}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.wrap{max-width:1160px;margin:auto;padding:0 28px}header{position:sticky;top:0;z-index:10;background:#0b1220ee;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}nav{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:20px}.brand{font-size:19px;font-weight:800;letter-spacing:-.5px}.brand span{color:var(--accent)}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--accent)}.langs{display:flex;gap:4px;border:1px solid var(--line);border-radius:9px;padding:3px}.langs button{background:none;border:0;color:var(--muted);border-radius:6px;padding:5px 9px;font-size:13px}.langs button[aria-pressed=true]{background:var(--accent);color:#09271e;font-weight:700}.hero{min-height:560px;display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center;padding:88px 0 72px}.eyebrow{font:700 12px/1.5 ui-monospace,monospace;letter-spacing:2px;text-transform:uppercase;color:var(--accent)}h1{font-size:clamp(43px,6.3vw,76px);line-height:1.06;letter-spacing:-.055em;margin:20px 0 22px}h1 span{display:block;color:var(--accent)}.lead{font-size:19px;max-width:650px;color:var(--muted);margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:9px;padding:12px 20px;font-weight:700;font-size:14px}.btn.primary{background:var(--accent);border-color:var(--accent);color:#09271e}.btn:hover{transform:translateY(-2px);border-color:var(--accent)}.terminal{background:#0d1726;border:1px solid #32465d;border-radius:16px;box-shadow:0 24px 70px #0005;overflow:hidden}.termbar{display:flex;align-items:center;gap:7px;padding:15px 19px;background:#172337;border-bottom:1px solid var(--line)}.dot{width:10px;height:10px;border-radius:50%;background:#f47979}.dot:nth-child(2){background:#ecc16a}.dot:nth-child(3){background:var(--accent)}.termname{margin-left:auto;color:var(--muted);font:12px ui-monospace,monospace}.terminal pre{margin:0;padding:30px 24px;color:#cdd9ed;font:clamp(11px,1.45vw,15px)/1.9 ui-monospace,SFMono-Regular,Consolas,monospace;overflow:auto}.kw{color:#b9a2ff}.str{color:var(--accent)}.comment{color:#8a9cb6}.stats{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:13px;background:#101b2a;overflow:hidden}.stat{padding:25px 29px}.stat+.stat{border-left:1px solid var(--line)}.stat strong{display:block;font-size:30px;letter-spacing:-1px;color:var(--accent);line-height:1.3}.stat span{font-size:14px;color:var(--muted)}section{padding:84px 0 0}h2{margin:10px 0 12px;font-size:clamp(30px,4vw,46px);line-height:1.15;letter-spacing:-.04em}.intro{max-width:740px;margin:0 0 28px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{border:1px solid var(--line);background:linear-gradient(140deg,#152235,#101a29);border-radius:14px;padding:27px;display:flex;flex-direction:column;min-width:0}.card:hover{border-color:#4c6b7b}.card.feature{grid-column:1/-1;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:30px}.tag{font:700 11px/1.4 ui-monospace,monospace;letter-spacing:1.2px;color:var(--blue);text-transform:uppercase}.card h3{font-size:24px;letter-spacing:-.025em;line-height:1.25;margin:12px 0 8px}.card p{color:var(--muted);margin:0 0 18px}.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}.chip{padding:4px 10px;border-radius:6px;background:#1b2c40;color:#c8d7eb;font:12px/1.5 ui-monospace,monospace;border:1px solid #2b4058}.metric{border:1px solid #305b54;background:#102b2b;border-radius:12px;padding:26px}.metric strong{display:block;color:var(--accent);font-size:clamp(33px,5vw,56px);letter-spacing:-.05em;line-height:1.1}.metric span{color:#b6d8d2;font-size:14px;display:block;margin-top:12px}.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.skills h3{margin:0 0 14px;font-size:18px}.skills .card{padding:22px}.contact{margin:80px 0 40px;padding:40px;border:1px solid #315f5c;border-radius:18px;background:linear-gradient(120deg,#12302f,#13263d);display:flex;align-items:center;justify-content:space-between;gap:24px}.contact h2{margin:8px 0}.contact p{color:var(--muted);margin:0}.contact .btn{white-space:nowrap}footer{border-top:1px solid var(--line);padding:24px 0 32px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer a:hover{color:var(--accent)}@media(max-width:780px){.wrap{padding:0 20px}.hero{grid-template-columns:1fr;gap:32px;padding:58px 0 40px;min-height:0}.navlinks{display:none}.stats .stat{padding:18px 14px}.stat strong{font-size:22px}.stat span{font-size:12px}.grid,.skills{grid-template-columns:1fr}.card.feature{grid-template-columns:1fr}.contact{flex-direction:column;align-items:flex-start;padding:26px;margin-top:60px}section{padding-top:60px}}@media(max-width:400px){.wrap{padding:0 14px}.stats{grid-template-columns:1fr}.stat+.stat{border-left:0;border-top:1px solid var(--line)}.card{padding:20px}.brand{font-size:16px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.btn:hover{transform:none}}
+.card.wide {grid-column: 1 / -1;}
+.project-gallery {display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));gap: 12px; margin: 15px 0;}
+.project-gallery a {position: relative; display: block; transition: transform 0.3s ease;}
+.project-gallery a:first-child {grid-column: 1 / -1;}
+.project-gallery img { display: block;
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    cursor: zoom-in;
+}
+
+@media (hover: hover) and (min-width: 781px) {
+    .project-gallery a:hover {
+        transform: scale(1.3);
+        z-index: 5;
+    }
+}
+</style>
+</head>
+<body>
+    <header>
+        <nav class="wrap" aria-label="Navigation">
+            <a class="brand" href="#top">&lt;<span>ST</span> /&gt; Sergiy Turenko</a>
+            <div class="navlinks">
+                <a href="index.html"
+                data-uk="Головна"
+                data-en="Home">Головна</a>
+
+                <a href="index.html#skills"
+                data-uk="Навички"
+                data-en="Skills">Навички</a>
+
+                <a href="index.html#contact"
+                data-uk="Контакти"
+                data-en="Contact">Контакти</a>
+            </div>
+            <div class="langs" aria-label="Language">
+                <button type="button" data-lang="uk" aria-pressed="true">UA</button>
+                <button type="button" data-lang="en" aria-pressed="false">EN</button>
+            </div>
+        </nav>
+    </header>
+    <main class="wrap" id="top">
+        <section id="projects">
+            <div class="eyebrow">PORTFOLIO</div>
+            <h2 data-uk="Обрані проєкти" data-en="Selected projects">Обрані проєкти</h2>
+            <p class="intro" data-uk="Практичні рішення для бізнесу та повсякденних задач. Описані реалізовані функції без розкриття даних клієнтів." data-en="Practical solutions for business and everyday workflows. Implemented features are described without disclosing client data.">Практичні рішення для бізнесу та повсякденних задач. Описані реалізовані функції без розкриття даних клієнтів.</p>
+            <h2 data-uk="Odoo — CRM, ERP та інтеграції"
+                data-en="Odoo — CRM, ERP &amp; Integrations">
+                Odoo — CRM, ERP та інтеграції
+            </h2>
+            <div class="grid">
+                <article class="card feature">
+                    <div>
+                        <div class="tag">E-commerce integration</div>
+                        <h3>Odoo eBay Hub</h3>
+                        <p data-uk="Інтеграція Odoo 19 з eBay: OAuth, імпорт і оновлення оголошень, повідомлення, пропозиції постачальників, масова перевірка цін, облік витрат і прибутку." data-en="Odoo 19 and eBay integration: OAuth, listing import and updates, messages, supplier offers, bulk price checks, expense and profit tracking.">Інтеграція Odoo 19 з eBay: OAuth, імпорт і оновлення оголошень, повідомлення, пропозиції постачальників, масова перевірка цін, облік витрат і прибутку.</p>
+                        <div class="chips">
+                            <span class="chip">Python</span>
+                            <span class="chip">Odoo 19</span>
+                            <span class="chip">eBay API</span>
+                            <span class="chip">PostgreSQL</span>
+                            <span class="chip">CSV / XLSX</span>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <strong>565 006</strong>
+                        <span data-uk="товарних позицій постачальників оброблено за один запуск" data-en="supplier items processed in a single run">товарних позицій постачальників оброблено за один запуск</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="tag">CRM</div>
+                    <h3>Jewelry CRM</h3>
+                    <p data-uk="Кастомна CRM для ювелірного бізнесу: каталог, індивідуальні замовлення, робота з постачальниками, комерційні пропозиції, рахунки та PDF-документи." data-en="Custom CRM for a jewelry business: catalog, bespoke orders, supplier workflows, quotations, invoices and PDF documents.">Кастомна CRM для ювелірного бізнесу: каталог, індивідуальні замовлення, робота з постачальниками, комерційні пропозиції, рахунки та PDF-документи.</p>
+                    <div class="chips">
+                        <span class="chip">Python</span>
+                        <span class="chip">Odoo</span>
+                        <span class="chip">REST API</span>
+                        <span class="chip">QWeb</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="tag">ERP</div>
+                    <h3>Odoo ERP Implementation</h3>
+                    <p data-uk="Налаштування Odoo Enterprise: склади, маршрути, виробництво, закупівлі, продажі, облік витрат, друковані форми та перенесення в робоче середовище." data-en="Odoo Enterprise implementation: warehouses, routes, manufacturing, purchasing, sales, expense tracking, report templates and production migration.">Налаштування Odoo Enterprise: склади, маршрути, виробництво, закупівлі, продажі, облік витрат, друковані форми та перенесення в робоче середовище.</p>
+                    <div class="chips">
+                        <span class="chip">Odoo Enterprise</span>
+                        <span class="chip">Inventory</span>
+                        <span class="chip">MRP</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3 data-uk="Маркетплейси"
+                        data-en="Marketplaces">
+                        Маркетплейси
+                    </h3>
+
+                    <p data-uk="Автоматизація дропшипінгу, робота з постачальниками, інтеграція маркетплейсів з Odoo."
+                    data-en="Dropshipping automation, supplier management, marketplace with Odoo.">
+                        Автоматизація дропшипінгу, робота з постачальниками, інтеграція маркетплейсів з Odoo.
+                    </p>
+
+                    <div class="chips">
+                        <span class="chip">Prom.ua</span>
+                        <span class="chip">Rozetka</span>
+                        <span class="chip">Odoo</span>
+                        <span class="chip">Python</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3 data-uk="Логістика" data-en="Logistics">
+                        Логістика
+                    </h3>
+                    <p data-uk="Інтеграція Odoo з службами доставки: Nova Poshta, Meest Express. Автоматизація створення накладних та відстеження посилок." data-en="Odoo integration with delivery services: Nova Poshta, Meest Express, Justin, Ukrposhta and others. Automating waybill creation and parcel tracking.">Інтеграція Odoo з службами доставки: Nova Poshta, Meest Express, Justin, Ukrposhta та іншими. Автоматизація створення накладних та відстеження посилок.</p>
+                    <div class="chips">
+                        <span class="chip">Nova Poshta</span>
+                        <span class="chip">Meest Express</span>
+                        <span class="chip">Odoo</span>
+                        <span class="chip">Python</span>
+                    </div>
+                </article>
+                <article class="card wide">
+                    <h3>Facebook &amp; Etsy</h3>
+
+                    <p data-uk="Інтеграція Facebook Lead Ads з Odoo CRM, імпорт фінансових звітів Etsy та формування квартальної звітності."
+                    data-en="Facebook Lead Ads integration with Odoo CRM, Etsy financial report import and quarterly reporting.">
+                        Інтеграція Facebook Lead Ads з Odoo CRM, імпорт фінансових звітів Etsy та формування квартальної звітності.
+                    </p>
+
+                    <div class="chips">
+                        <span class="chip">Odoo 19</span>
+                        <span class="chip">Meta API</span>
+                        <span class="chip">Etsy</span>
+                        <span class="chip">Python</span>
+                    </div>
+                </article>
+                </div>
+
+            <h2 data-uk="Telegram-боти та інтеграції"
+                data-en="Telegram Bots &amp; Integrations">
+                Telegram-боти та інтеграції
+            </h2>
+
+            <article class="card wide">
+                <h3>Shop Monitor Bot</h3>
+
+                <p data-uk="Telegram-бот для автоматизованого моніторингу інтернет-магазинів, збору інформації про товари, знижки та акційні пропозиції. Надсилання сповіщень користувачам про акції."
+                data-en="Telegram bot for automated online store monitoring, product data collection, discount tracking and promotional notifications.">
+                    Telegram-бот для автоматизованого моніторингу інтернет-магазинів, збору інформації про товари, знижки та акційні пропозиції. Надсилання сповіщень користувачам про акції.
+                </p>
+                <div class="project-gallery">
+                    <a href="images/bots/shop-monitor.webp" target="_blank" rel="noopener">
+                        <img src="images/bots/shop-monitor.webp"
+                            alt="Shop Monitor Bot" loading="lazy">
+                    </a>
+                </div>
+
+                <div class="chips">
+                    <span class="chip">Python</span>
+                    <span class="chip">Telegram Bot API</span>
+                    <span class="chip">Web Scraping</span>
+                    <span class="chip">Automation</span>
+                </div>
+            </article>
+
+            <div class="grid">
+                <article class="card">
+                    <h3>Freelance Order Bot</h3>
+
+                    <p data-uk="Telegram-бот для моніторингу фриланс-проєктів, автоматичної фільтрації замовлень та надсилання сповіщень."
+                    data-en="Telegram bot for monitoring freelance projects, automatic job filtering and notifications.">
+                        Telegram-бот для моніторингу фриланс-проєктів, автоматичної фільтрації замовлень та надсилання сповіщень.
+                    </p>
+                    <div class="project-gallery">
+                        <a href="images/bots/freelance-order.webp" target="_blank" rel="noopener">
+                            <img src="images/bots/freelance-order.webp"
+                                alt="Freelance Order Bot" loading="lazy">
+                        </a>
+                    </div>
+
+                    <div class="chips">
+                        <span class="chip">Python</span>
+                        <span class="chip">Aiogram</span>
+                        <span class="chip">REST API</span>
+                        <span class="chip">Docker</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="tag">Desktop &amp; bot</div>
+                    <h3>School Control</h3>
+                    <p data-uk="Застосунок для Windows з навчальними режимами, керуванням через Telegram, сповіщеннями та обмеженнями доступу до сайтів." data-en="Windows application with learning modes, Telegram-based remote controls, notifications and website access restrictions.">Застосунок для Windows з навчальними режимами, керуванням через Telegram, сповіщеннями та обмеженнями доступу до сайтів.</p>
+                    <div class="project-gallery">
+                        <a href="images/bots/school-control.webp" target="_blank" rel="noopener">
+                            <img src="images/bots/school-control.webp"
+                                alt="School Control" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="chips">
+                        <span class="chip">Python</span>
+                        <span class="chip">aiogram</span>
+                        <span class="chip">Windows Service</span>
+                        <span class="chip">Google Classroom</span>
+                    </div>
+                </article>
+            </div>
+
+            <h2>Django &amp; FastAPI</h2>
+
+            <div class="grid">
+                <article class="card">
+                    <h3>Hotel Management System</h3>
+
+                    <p data-uk="Вебзастосунок для готельного бізнесу. Розробка серверної частини на FastAPI та клієнтської частини на Angular, взаємодія через REST API."
+                    data-en="Web application for the hotel business. Backend development with FastAPI, frontend development with Angular and REST API integration.">
+                        Вебзастосунок для готельного бізнесу. Розробка серверної частини на FastAPI та клієнтської частини на Angular, взаємодія через REST API.
+                    </p>
+
+                    <div class="project-gallery">
+                        <a href="images/hotel/dashboard.webp" target="_blank" rel="noopener">
+                            <img src="images/hotel/dashboard.webp"
+                                alt="Hotel Dashboard" loading="lazy">
+                        </a>
+                        <a href="images/hotel/bookings.webp" target="_blank" rel="noopener">
+                            <img src="images/hotel/bookings.webp"
+                                alt="Hotel Bookings" loading="lazy">
+                        </a>
+                        <a href="images/hotel/rooms.webp" target="_blank" rel="noopener">
+                            <img src="images/hotel/rooms.webp"
+                                alt="Hotel Rooms" loading="lazy">
+                        </a>
+                    </div>
+
+                    <div class="chips">
+                        <span class="chip">Python</span>
+                        <span class="chip">FastAPI</span>
+                        <span class="chip">Angular</span>
+                        <span class="chip">TypeScript</span>
+                        <span class="chip">REST API</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="tag">Web application</div>
+                    <h3>Cloudinary Media Tool</h3>
+                    <p data-uk="Вебзастосунок для завантаження та обробки медіафайлів: обрізання зображень, видалення й заміна фону, інтеграція з Cloudinary." data-en="Web application for media upload and processing: image cropping, background removal and replacement, with Cloudinary integration.">Вебзастосунок для завантаження та обробки медіафайлів: обрізання зображень, видалення й заміна фону, інтеграцІя з Cloudinary.</p>
+                    <div class="project-gallery">
+                        <a href="images/cloudinary/cloudinary-media.webp" target="_blank" rel="noopener">
+                            <img src="images/cloudinary/cloudinary-media.webp"
+                                alt="Cloudinary Media Tool" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="chips">
+                        <span class="chip">FastAPI</span>
+                        <span class="chip">Cloudinary</span>
+                        <span class="chip">Bootstrap</span>
+                        <span class="chip">Docker</span>
+                    </div>
+                </article>
+                <article class="card wide">
+                    <div class="tag">TELEPHONY & AUTOMATION</div>
+
+                    <h3>MX Pilot — Malaysia</h3>
+
+                    <p data-uk="Система автоматизації холодних дзвінків. Інтеграція з Telnyx API, одиночні та масові дзвінки, визначення автовідповідача (AMD), журнал дзвінків та статистика результатів."
+                    data-en="Cold call automation system. Telnyx API integration, single and bulk calls, answering machine detection (AMD), call history and result statistics.">
+                        Система автоматизації холодних дзвінків.
+                        Інтеграція з Telnyx API, одиночні та масові дзвінки,
+                        визначення автовідповідача (AMD), журнал дзвінків
+                        та статистика результатів.
+                    </p>
+
+                    <div class="project-gallery">
+                        <a href="images/malaysia/malaysia-calls.webp"
+                        target="_blank" rel="noopener">
+                            <img src="images/malaysia/malaysia-calls.webp"
+                                alt="MX Pilot — Call Dashboard"
+                                loading="lazy">
+                        </a>
+                    </div>
+
+                    <div class="chips">
+                        <span class="chip">Python</span>
+                        <span class="chip">FastAPI</span>
+                        <span class="chip">Telnyx API</span>
+                        <span class="chip">SQLite</span>
+                        <span class="chip">AMD</span>
+                        <span class="chip">Docker</span>
+                    </div>
+                </article>
+            </div>
+        </section >
+<footer><span>© 2026 Sergiy Turenko · Python Developer</span><a href="#top" data-uk="На початок ↑" data-en="Back to top ↑">На початок ↑</a></footer></main>
+<script>
+(()=>{const buttons=[...document.querySelectorAll('[data-lang]')];function setLanguage(lang){if(!['uk','en'].includes(lang))lang='uk';document.documentElement.lang=lang;document.querySelectorAll('[data-uk][data-en]').forEach(el=>{el.textContent=el.dataset[lang]});buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));try{localStorage.setItem('portfolio-language',lang)}catch(e){}}buttons.forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.lang)));let lang='uk';try{lang=localStorage.getItem('portfolio-language')||'uk'}catch(e){}setLanguage(lang)})();
+</script></body></html>
